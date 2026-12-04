@@ -1,17 +1,17 @@
 {
-  "week_start": "2026-11-27",
-  "next_reset_date": "2026-12-04",
+  "week_start": "2026-12-04",
+  "next_reset_date": "2026-12-11",
   "reset_schedule": "Friday morning",
-  "screenshot_date": "2026-11-27",
-  "captured_at": "2026-11-27T17:11:10.508000+00:00",
+  "screenshot_date": "2026-12-04",
+  "captured_at": "2026-12-04T16:18:07.192000+00:00",
   "completed": 0,
   "total": 4,
   "goals": [
     {
       "number": 1,
-      "title": "Win 10 ParkgamesasaCrew",
+      "title": "Get 20 Blocks",
       "progress": 0,
-      "target": 10,
+      "target": 20,
       "cxp": 1000,
       "status": "active"
     },

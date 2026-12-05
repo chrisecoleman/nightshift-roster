@@ -2,34 +2,34 @@
   "week_start": "2026-12-04",
   "next_reset_date": "2026-12-11",
   "reset_schedule": "Friday morning",
-  "screenshot_date": "2026-12-04",
-  "captured_at": "2026-12-04T16:18:07.192000+00:00",
-  "completed": 0,
+  "screenshot_date": "2026-12-05",
+  "captured_at": "2026-12-05T23:58:32.767000+00:00",
+  "completed": 2,
   "total": 4,
   "goals": [
     {
       "number": 1,
       "title": "Get 20 Blocks",
-      "progress": 0,
+      "progress": 21,
       "target": 20,
       "cxp": 1000,
-      "status": "active"
+      "status": "complete"
     },
     {
       "number": 2,
-      "title": null,
-      "progress": null,
-      "target": null,
+      "title": "(",
+      "progress": 50,
+      "target": 50,
       "cxp": 2000,
-      "status": "locked"
+      "status": "complete"
     },
     {
       "number": 3,
-      "title": null,
-      "progress": null,
-      "target": null,
+      "title": "Get 700 Assists",
+      "progress": 68,
+      "target": 700,
       "cxp": 5000,
-      "status": "locked"
+      "status": "active"
     },
     {
       "number": 4,

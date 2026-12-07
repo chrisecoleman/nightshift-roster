@@ -3,8 +3,8 @@
   "next_reset_date": "2026-12-11",
   "reset_schedule": "Friday morning",
   "screenshot_date": "2026-12-06",
-  "captured_at": "2026-12-06T19:39:45.830000+00:00",
-  "completed": 2,
+  "captured_at": "2026-12-07T04:32:22.564000+00:00",
+  "completed": 3,
   "total": 4,
   "goals": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "number": 2,
-      "title": "(",
+      "title": "Play 503 v 3 ParkgamesasaCrew",
       "progress": 50,
       "target": 50,
       "cxp": 2000,
@@ -26,18 +26,18 @@
     {
       "number": 3,
       "title": "Get 700 Assists",
-      "progress": 408,
+      "progress": 703,
       "target": 700,
       "cxp": 5000,
-      "status": "active"
+      "status": "complete"
     },
     {
       "number": 4,
-      "title": null,
-      "progress": null,
-      "target": null,
+      "title": "a Crew",
+      "progress": 0,
+      "target": 300,
       "cxp": 7500,
-      "status": "locked"
+      "status": "active"
     }
   ],
   "completion_reward": {

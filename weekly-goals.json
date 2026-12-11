@@ -1,43 +1,43 @@
 {
-  "week_start": "2026-12-04",
-  "next_reset_date": "2026-12-11",
+  "week_start": "2026-12-11",
+  "next_reset_date": "2026-12-18",
   "reset_schedule": "Friday morning",
-  "screenshot_date": "2026-12-06",
-  "captured_at": "2026-12-07T04:32:22.564000+00:00",
-  "completed": 3,
+  "screenshot_date": "2026-12-11",
+  "captured_at": "2026-12-11T16:12:53.402000+00:00",
+  "completed": 0,
   "total": 4,
   "goals": [
     {
       "number": 1,
-      "title": "Get 20 Blocks",
-      "progress": 21,
-      "target": 20,
+      "title": "Get 40 Steals",
+      "progress": 0,
+      "target": 40,
       "cxp": 1000,
-      "status": "complete"
+      "status": "active"
     },
     {
       "number": 2,
-      "title": "Play 503 v 3 ParkgamesasaCrew",
-      "progress": 50,
-      "target": 50,
+      "title": null,
+      "progress": null,
+      "target": null,
       "cxp": 2000,
-      "status": "complete"
+      "status": "locked"
     },
     {
       "number": 3,
-      "title": "Get 700 Assists",
-      "progress": 703,
-      "target": 700,
+      "title": null,
+      "progress": null,
+      "target": null,
       "cxp": 5000,
-      "status": "complete"
+      "status": "locked"
     },
     {
       "number": 4,
-      "title": "a Crew",
-      "progress": 0,
-      "target": 300,
+      "title": null,
+      "progress": null,
+      "target": null,
       "cxp": 7500,
-      "status": "active"
+      "status": "locked"
     }
   ],
   "completion_reward": {

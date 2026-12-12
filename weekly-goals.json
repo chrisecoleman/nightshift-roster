@@ -3,25 +3,25 @@
   "next_reset_date": "2026-12-18",
   "reset_schedule": "Friday morning",
   "screenshot_date": "2026-12-11",
-  "captured_at": "2026-12-11T16:12:53.402000+00:00",
-  "completed": 0,
+  "captured_at": "2026-12-12T05:01:12.530000+00:00",
+  "completed": 1,
   "total": 4,
   "goals": [
     {
       "number": 1,
       "title": "Get 40 Steals",
-      "progress": 0,
+      "progress": 41,
       "target": 40,
       "cxp": 1000,
-      "status": "active"
+      "status": "complete"
     },
     {
       "number": 2,
-      "title": null,
-      "progress": null,
-      "target": null,
+      "title": "Get 175 Dunks",
+      "progress": 89,
+      "target": 175,
       "cxp": 2000,
-      "status": "locked"
+      "status": "active"
     },
     {
       "number": 3,

@@ -76,7 +76,7 @@
     },
     {
       "name": "CabecaGrande69",
-      "in_discord": true,
+      "in_discord": null,
       "role": "Member",
       "platform": null,
       "weekly_cxp": 294,

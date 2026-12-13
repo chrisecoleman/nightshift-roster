@@ -2,9 +2,9 @@
   "week_start": "2026-12-11",
   "next_reset_date": "2026-12-18",
   "reset_schedule": "Friday morning",
-  "screenshot_date": "2026-12-11",
-  "captured_at": "2026-12-12T05:01:12.530000+00:00",
-  "completed": 1,
+  "screenshot_date": "2026-12-12",
+  "captured_at": "2026-12-13T06:16:13.472000+00:00",
+  "completed": 2,
   "total": 4,
   "goals": [
     {
@@ -18,18 +18,18 @@
     {
       "number": 2,
       "title": "Get 175 Dunks",
-      "progress": 89,
+      "progress": 180,
       "target": 175,
       "cxp": 2000,
-      "status": "active"
+      "status": "complete"
     },
     {
       "number": 3,
-      "title": null,
-      "progress": null,
-      "target": null,
+      "title": "Score 1500 Points",
+      "progress": 1001,
+      "target": 1500,
       "cxp": 5000,
-      "status": "locked"
+      "status": "active"
     },
     {
       "number": 4,

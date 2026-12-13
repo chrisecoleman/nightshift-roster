@@ -2,9 +2,9 @@
   "week_start": "2026-12-11",
   "next_reset_date": "2026-12-18",
   "reset_schedule": "Friday morning",
-  "screenshot_date": "2026-12-12",
-  "captured_at": "2026-12-13T06:16:13.472000+00:00",
-  "completed": 2,
+  "screenshot_date": "2026-12-13",
+  "captured_at": "2026-12-13T19:14:37.214000+00:00",
+  "completed": 3,
   "total": 4,
   "goals": [
     {
@@ -26,18 +26,18 @@
     {
       "number": 3,
       "title": "Score 1500 Points",
-      "progress": 1001,
+      "progress": 1502,
       "target": 1500,
       "cxp": 5000,
-      "status": "active"
+      "status": "complete"
     },
     {
       "number": 4,
-      "title": null,
-      "progress": null,
-      "target": null,
+      "title": "Crew",
+      "progress": 0,
+      "target": 150,
       "cxp": 7500,
-      "status": "locked"
+      "status": "active"
     }
   ],
   "completion_reward": {

@@ -1,43 +1,43 @@
 {
-  "week_start": "2026-12-11",
-  "next_reset_date": "2026-12-18",
+  "week_start": "2026-12-18",
+  "next_reset_date": "2026-12-25",
   "reset_schedule": "Friday morning",
-  "screenshot_date": "2026-12-13",
-  "captured_at": "2026-12-13T19:14:37.214000+00:00",
-  "completed": 3,
+  "screenshot_date": "2026-12-18",
+  "captured_at": "2026-12-18T16:16:22.508000+00:00",
+  "completed": 0,
   "total": 4,
   "goals": [
     {
       "number": 1,
-      "title": "Get 40 Steals",
-      "progress": 41,
-      "target": 40,
+      "title": "Score 250 Points",
+      "progress": 0,
+      "target": 250,
       "cxp": 1000,
-      "status": "complete"
+      "status": "active"
     },
     {
       "number": 2,
-      "title": "Get 175 Dunks",
-      "progress": 180,
-      "target": 175,
+      "title": null,
+      "progress": null,
+      "target": null,
       "cxp": 2000,
-      "status": "complete"
+      "status": "locked"
     },
     {
       "number": 3,
-      "title": "Score 1500 Points",
-      "progress": 1502,
-      "target": 1500,
+      "title": null,
+      "progress": null,
+      "target": null,
       "cxp": 5000,
-      "status": "complete"
+      "status": "locked"
     },
     {
       "number": 4,
-      "title": "Crew",
-      "progress": 0,
-      "target": 150,
+      "title": null,
+      "progress": null,
+      "target": null,
       "cxp": 7500,
-      "status": "active"
+      "status": "locked"
     }
   ],
   "completion_reward": {

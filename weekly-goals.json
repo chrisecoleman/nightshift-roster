@@ -1,17 +1,17 @@
 {
-  "week_start": "2026-12-18",
-  "next_reset_date": "2026-12-25",
+  "week_start": "2026-12-25",
+  "next_reset_date": "2027-01-01",
   "reset_schedule": "Friday morning",
-  "screenshot_date": "2026-12-18",
-  "captured_at": "2026-12-18T16:16:22.508000+00:00",
+  "screenshot_date": "2026-12-25",
+  "captured_at": "2026-12-25T16:05:45.624000+00:00",
   "completed": 0,
   "total": 4,
   "goals": [
     {
       "number": 1,
-      "title": "Score 250 Points",
+      "title": "(",
       "progress": 0,
-      "target": 250,
+      "target": 25,
       "cxp": 1000,
       "status": "active"
     },
